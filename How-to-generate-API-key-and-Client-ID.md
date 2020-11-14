@@ -8,7 +8,7 @@ Go to the [Google API Console](https://console.developers.google.com/project). C
 
 ### Google Calendar API
 
-Go to [APIs Explorer](https://developers.google.com/apis-explorer/), search for the **Google Calendar API** and click activate.
+Go to [APIs Explorer](https://developers.google.com/apis-explorer/), search for the **Google Calendar API** and click the Enable button.
 
 To enable an API for your project, do the following:
 
