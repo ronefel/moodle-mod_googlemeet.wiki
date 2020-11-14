@@ -1,5 +1,5 @@
 ### Get a Google Account
-First, [sign up](https://www.google.com/accounts){:target="_blank"} for a Google Account if you do not already have one.
+First, [sign up](https://www.google.com/accounts) for a Google Account if you do not already have one.
 
 ### Create a Google project
 Go to the [Google API Console](https://console.developers.google.com/project). Click **Create project**, enter a name, and click **Create**.
