@@ -6,9 +6,9 @@ First, [sign up](https://www.google.com/accounts) for a Google Account if you do
 
 Go to the [Google API Console](https://console.developers.google.com/project). Click **Create project**, enter a name, and click **Create**.
 
-### Enable Google APIs
+### Google Calendar API
 
-Next, decide which Google APIs your application needs to use and enable them for your project. Use the [APIs Explorer](https://developers.google.com/apis-explorer/) to explore Google APIs that the JavaScript client library can work with.
+Go to [APIs Explorer](https://developers.google.com/apis-explorer/), search for the **Google Calendar API** and click activate.
 
 To enable an API for your project, do the following:
 
