@@ -6,49 +6,25 @@ First, [sign up](https://www.google.com/accounts) for a Google Account if you do
 
 Go to the [Google API Console](https://console.developers.google.com/project). Click **Create project**, enter a name, and click **Create**.
 
-### Google Calendar API
+### Enable Google APIs
 
-Go to [APIs Explorer](https://developers.google.com/apis-explorer/), search for the **Google Calendar API** and click the Enable button.
+For the Google Meet plug-in to work, you need to enable the Google Calendar API and the Google Drive API.
 
-To enable an API for your project, do the following:
+To enable the APIs, do the following:
+1. Open the API library in the Google API console. The API Library lists all available APIs, grouped by product family and popularity.
+2. Search the Google Calendar API and click the Enable button.
+3. Search the Google Drive API and click the Enable button.
+4. If prompted, activate billing.
+5. If prompted, accept the API Terms of Service.
 
-1.  [Open the API Library](https://console.developers.google.com/apis/library) in the Google API Console. If prompted, select a project or create a new one. The API Library lists all available APIs, grouped by product family and popularity.
-2.  If the API you want to enable isn't visible in the list, use search to find it.
-3.  Select the API you want to enable, then click the **Enable** button.
-4.  If prompted, enable billing.
-5.  If prompted, accept the API's Terms of Service.
+### Get access keys
 
-### Get access keys for your application
-
-Google defines two levels of API access:
-
-<table>
-  <tr>
-    <th>Level</th>
-    <th>Description</th>
-    <th>Requires:</th>
-  </tr>
-  <tr>
-    <td>Simple</td>
-    <td>API calls do not access any private user data</td>
-    <td>API key</td>
-  </tr>
-  <tr>
-    <td>Authorized</td>
-    <td>API calls can read and write private user data, or the application's
-    own data</td>
-    <td>OAuth 2.0 credentials</td>
-  </tr>
-</table>
-
-#### To acquire an API key for simple access, do the following:
+To acquire the API key, do the following:
 
 1.  Open the [Credentials page](https://console.developers.google.com/apis/credentials) in the "APIs & Services" console.
-2.  Click **Create credentials > API key** and select the appropriate key type.
+2.  Click **Create credentials > API key**. We'll look at access restrictions in the next topic.
 
-To keep your API keys secure, follow the [best practices for securely using API keys](https://support.google.com/cloud/answer/6310037).
-
-#### To acquire OAuth 2.0 credentials for authorized access, do the following:
+#### To acquire the OAuth client ID, do the following:
 
 1.  Open the [Credentials page](https://console.developers.google.com/apis/credentials) in the "APIs & Services" console.
 2.  Click **Create credentials > OAuth client ID** and select the appropriate Application type.
