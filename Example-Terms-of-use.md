@@ -1,53 +1,54 @@
-<h2>1. Termos</h2>
-<p>Ao acessar ao site <a href='http://facimed.edu.br'>Facimed</a>, concorda em cumprir estes termos de serviço, todas as
-    leis e regulamentos aplicáveis ​​e concorda que é responsável pelo cumprimento de todas as leis locais aplicáveis.
-    Se você não concordar com algum desses termos, está proibido de usar ou acessar este site. Os materiais contidos
-    neste site são protegidos pelas leis de direitos autorais e marcas comerciais aplicáveis.</p>
-<h2>2. Uso de Licença</h2>
-<p>É concedida permissão para baixar temporariamente uma cópia dos materiais (informações ou software) no site Facimed ,
-    apenas para visualização transitória pessoal e não comercial. Esta é a concessão de uma licença, não uma
-    transferência de título e, sob esta licença, você não pode: </p>
+<h2>1.Terms of Service</h2>
+<h3>1. Terms</h3>
+<p>By accessing the website at <a href='http://facimed.edu.br'>Facimed</a> you are agreeing to be bound by these terms
+    of service, all applicable laws and regulations, and agree that you are responsible for compliance with any
+    applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing this
+    site. The materials contained in this website are protected by applicable copyright and trademark law.</p>
+<h3>2. Use License</h3>
 <ol>
-    <li>modificar ou copiar os materiais;  </li>
-    <li>usar os materiais para qualquer finalidade comercial ou para exibição pública (comercial ou não comercial); 
+    <li> Permission is granted to temporarily download one copy of the materials (information or software) on Facimed's
+        website for personal, non-commercial transitory viewing only. This is the grant of a licence, not a transfer of
+        title, and under this licence you may not: <ol>
+            <li>modify or copy the materials;</li>
+            <li>use the materials for any commercial purpose, or for any public display (commercial or non-commercial);
+            </li>
+            <li>attempt to decompile or reverse engineer any software contained on Facimed website;</li>
+            <li>remove any copyright or other proprietary notations from the materials; or</li>
+            <li>transfer the materials to another person or 'mirror' the materials on any other server.</li>
+        </ol>
     </li>
-    <li>tentar descompilar ou fazer engenharia reversa de qualquer software contido no site Facimed;  </li>
-    <li>remover quaisquer direitos autorais ou outras notações de propriedade dos materiais; ou  </li>
-    <li>transferir os materiais para outra pessoa ou 'espelhe' os materiais em qualquer outro servidor.</li>
+    <li> 2. This licence shall automatically terminate if you violate any of these restrictions and may be terminated by
+        Facimed at any time. Upon terminating your viewing of these materials or upon the termination of this licence,
+        you must destroy any downloaded materials in your possession whether in electronic or printed format. </li>
 </ol>
-<p>Esta licença será automaticamente rescindida se você violar alguma dessas restrições e poderá ser rescindida por
-    Facimed a qualquer momento. Ao encerrar a visualização desses materiais ou após o término desta licença, você deve
-    apagar todos os materiais baixados em sua posse, seja em formato eletrónico ou impresso.</p>
-<h2>3. Isenção de responsabilidade</h2>
+<h3>3. Disclaimer</h3>
 <ol>
-    <li>Os materiais no site da Facimed são fornecidos 'como estão'. Facimed não oferece garantias, expressas ou
-        implícitas, e, por este meio, isenta e nega todas as outras garantias, incluindo, sem limitação, garantias
-        implícitas ou condições de comercialização, adequação a um fim específico ou não violação de propriedade
-        intelectual ou outra violação de direitos. </li>
-    <li>Além disso, o Facimed não garante ou faz qualquer representação relativa à precisão, aos resultados prováveis
-        ​​ou à confiabilidade do uso dos materiais em seu site ou de outra forma relacionado a esses materiais ou em
-        sites vinculados a este site.</li>
+    <li>1. The materials on Facimed's website are provided on an 'as is' basis. Facimed makes no warranties, expressed
+        or implied, and hereby disclaims and negates all other warranties including, without limitation, implied
+        warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of
+        intellectual property or other violation of rights.</li>
+    <li>2. Further, Facimed does not warrant or make any representations concerning the accuracy, likely results, or
+        reliability of the use of the materials on its website or otherwise relating to such materials or on any sites
+        linked to this site.</li>
 </ol>
-<h2>4. Limitações</h2>
-<p>Em nenhum caso o Facimed ou seus fornecedores serão responsáveis ​​por quaisquer danos (incluindo, sem limitação,
-    danos por perda de dados ou lucro ou devido a interrupção dos negócios) decorrentes do uso ou da incapacidade de
-    usar os materiais em Facimed, mesmo que Facimed ou um representante autorizado da Facimed tenha sido notificado
-    oralmente ou por escrito da possibilidade de tais danos. Como algumas jurisdições não permitem limitações em
-    garantias implícitas, ou limitações de responsabilidade por danos conseqüentes ou incidentais, essas limitações
-    podem não se aplicar a você.</p>
-<h2>5. Precisão dos materiais</h2>
-<p>Os materiais exibidos no site da Facimed podem incluir erros técnicos, tipográficos ou fotográficos. Facimed não
-    garante que qualquer material em seu site seja preciso, completo ou atual. Facimed pode fazer alterações nos
-    materiais contidos em seu site a qualquer momento, sem aviso prévio. No entanto, Facimed não se compromete a
-    atualizar os materiais.</p>
-<h2>6. Links</h2>
-<p>O Facimed não analisou todos os sites vinculados ao seu site e não é responsável pelo conteúdo de nenhum site
-    vinculado. A inclusão de qualquer link não implica endosso por Facimed do site. O uso de qualquer site vinculado é
-    por conta e risco do usuário.</p>
-</p>
-<h3>Modificações</h3>
-<p>O Facimed pode revisar estes termos de serviço do site a qualquer momento, sem aviso prévio. Ao usar este site, você
-    concorda em ficar vinculado à versão atual desses termos de serviço.</p>
-<h3>Lei aplicável</h3>
-<p>Estes termos e condições são regidos e interpretados de acordo com as leis do Facimed e você se submete
-    irrevogavelmente à jurisdição exclusiva dos tribunais naquele estado ou localidade.</p>
+<h3>4. Limitations</h3>
+<p>In no event shall Facimed or its suppliers be liable for any damages (including, without limitation, damages for loss
+    of data or profit, or due to business interruption) arising out of the use or inability to use the materials on
+    Facimed's website, even if Facimed or a Facimed authorised representative has been notified orally or in writing of
+    the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or
+    limitations of liability for consequential or incidental damages, these limitations may not apply to you.</p>
+<h3>5. Accuracy of materials</h3>
+<p>The materials appearing on Facimed's website could include technical, typographical, or photographic errors. Facimed
+    does not warrant that any of the materials on its website are accurate, complete or current. Facimed may make
+    changes to the materials contained on its website at any time without notice. However Facimed does not make any
+    commitment to update the materials.</p>
+<h3>6. Links</h3>
+<p>Facimed has not reviewed all of the sites linked to its website and is not responsible for the contents of any such
+    linked site. The inclusion of any link does not imply endorsement by Facimed of the site. Use of any such linked
+    website is at the user's own risk.</p>
+<h3>7. Modifications</h3>
+<p>Facimed may revise these terms of service for its website at any time without notice. By using this website you are
+    agreeing to be bound by the then current version of these terms of service.</p>
+<h3>8. Governing Law</h3>
+<p>These terms and conditions are governed by and construed in accordance with the laws of Facimed and you irrevocably
+    submit to the exclusive jurisdiction of the courts in that State or location.</p>
