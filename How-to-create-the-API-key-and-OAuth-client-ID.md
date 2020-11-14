@@ -13,7 +13,7 @@ Go to the [Google API Console](https://console.developers.google.com/project). C
 
 ### Enable Google APIs
 
-For the Google Meet plug-in to work, you need to enable the Google Calendar API and the Google Drive API.
+For the Google Meet plugin to work, you need to enable the Google Calendar API and the Google Drive API.
 
 To enable the APIs, do the following:
 1. [Open the API library](https://console.developers.google.com/apis/library) in the Google API console. The API Library lists all available APIs, grouped by product family and popularity.
