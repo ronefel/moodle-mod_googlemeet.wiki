@@ -34,6 +34,7 @@ To acquire the API key, do the following:
 4.  Select HTTP referrers (web sites) in the Application restrictions section.
 5.  Input at least one restriction in the Website restrictions section. To learn more visit [Adding HTTP restrictions](https://cloud.google.com/docs/authentication/api-keys?hl=en&visit_id=637409763149561891-468274355&rd=1#adding_http_restrictions)
 ![restrictapikey](https://nimbusweb.me/box/attachment/4863118/hc9uy2vivgr2omszcb3h/399KsrQEFwlYE4Vk/restrictapikey.png)
+6.  Click the **Save** button.
 
 
 To acquire the OAuth client ID, do the following:
@@ -44,16 +45,19 @@ To acquire the OAuth client ID, do the following:
 1.  To create an OAuth client ID, you must first set a product name on the consent screen, click **Configure consent screen** button.
 1.  If you are creating with a Google Workspace organizational account, select **Internal** in the User type section. Remembering that teachers who will use the Google Meet plugin in moodle must also have an account in the same organization.
     > If you don't have an organizational account, you'll need to select **External** and go through the Google verification process. To learn more, visit [Unverified Apps](https://support.google.com/cloud/answer/7454865?hl=en&ref_topic=3473162).
-1.  In step 1, OAuth consent screen, enter your Moodle site data.
-1.  In step 2, Scopes, click the **Add or remove scopes** button and add the scopes below:
+1.  In step 1, **OAuth consent screen**, enter your Moodle site data.
+1.  In step 2, **Scopes**, click the **Add or remove scopes** button and add the scopes below:
     * https://www.googleapis.com/auth/calendar.events
     * https://www.googleapis.com/auth/drive
 ![addscopes](https://nimbusweb.me/box/attachment/4863249/gs57ei43wa3p09lz4rrm/1vFZWE9rGZbb1rhD/addscopes.png)
+1.  Click the **Save and continue** button.
 1.  Return to the [Credentials page](https://console.developers.google.com/apis/credentials) in the "APIs and services" console.
 1.  Click **Create credentials > OAuth client ID** again.
 1.  In Application type, select the Web application.
 ![selectwebapplication](https://nimbusweb.me/box/attachment/4863100/a6hzyv9oel8q7g3baaqo/ErUefqlpGZHHwsZn/selectwebapplication.png)
 1.  Enter the URL of your Moodle site in the Authorized JavaScript origins section.
 ![authorizedorigins](https://nimbusweb.me/box/attachment/4863136/eu6z1ubxdazblv8mqw1m/3S1dCTeKXq9mF29J/authorizedorigins.png)
+1.  Click the **Save** button.
+
 
 Return to the [Credentials page](https://console.developers.google.com/apis/credentials) to view the keys.
