@@ -61,3 +61,6 @@ To acquire the OAuth client ID, do the following:
 
 
 Return to the [Credentials page](https://console.developers.google.com/apis/credentials) to view the keys.
+
+> ©2018 Google LLC All rights reserved.<br/>
+> Google Meet and the Google Meet logo are registered trademarks of Google LLC.
