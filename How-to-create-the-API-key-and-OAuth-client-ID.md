@@ -4,7 +4,7 @@
 
 - You must use a Google Workspace organizational account (formerly G Suite) to create the keys. It is possible to create the keys with a personal account, but you will have to go through Google verification before using it in production.
 
-- Teachers who will use the Google Meet plugin on moodle must also have an account with the same organization. If you intend to create the keys with a personal account, this is not necessary.
+- Teachers who will use the Google Meet™ for Moodle plugin must also have an account with the same organization. If you intend to create the keys with a personal account, this is not necessary.
 
 ### Create a Google project
 
@@ -13,7 +13,7 @@ Go to the [Google API Console](https://console.developers.google.com/project). C
 
 ### Enable Google APIs
 
-For the Google Meet plugin to work, you need to enable the Google Calendar API and the Google Drive API.
+For the Google Meet™ for Moodle plugin to work, you need to enable the Google Calendar API and the Google Drive API.
 
 To enable the APIs, do the following:
 1. [Open the API library](https://console.developers.google.com/apis/library) in the Google API console. The API Library lists all available APIs, grouped by product family and popularity.
@@ -43,7 +43,7 @@ To acquire the OAuth client ID, do the following:
 1.  Click **Create credentials > OAuth client ID**.
 ![createclientid](https://nimbusweb.me/box/attachment/4863109/viqz7ylh47wnnpizvfwe/mI1aue38yTOccgzU/createclientid.png)
 1.  To create an OAuth client ID, you must first set a product name on the consent screen, click **Configure consent screen** button.
-1.  If you are creating with a Google Workspace organizational account, select **Internal** in the User type section. Remembering that teachers who will use the Google Meet plugin in moodle must also have an account in the same organization.
+1.  If you are creating with a Google Workspace organizational account, select **Internal** in the User type section. Remembering that teachers who will use the Google Meet™ for Moodle plugin must also have an account in the same organization.
     > If you don't have an organizational account, you'll need to select **External** and go through the Google verification process. To learn more, visit [Unverified Apps](https://support.google.com/cloud/answer/7454865?hl=en&ref_topic=3473162).
 1.  In step 1, **OAuth consent screen**, enter your Moodle site data.
 1.  In step 2, **Scopes**, click the **Add or remove scopes** button and add the scopes below:
