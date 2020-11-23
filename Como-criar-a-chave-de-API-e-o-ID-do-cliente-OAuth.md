@@ -4,7 +4,7 @@
 
 - Você deve usar uma conta organizacional do Google Workspace (antigo G Suite) para criar as chaves. É possível criar as chaves com uma conta pessoal, mas você terá que passar pela verificação do Google antes de usa-los em produção.
 
-- Os professores que utilizarão o plugin Google Meet™ para moodle também deverão possuir uma conta na mesma organização. Se você pretende criar as chaves com uma conta pessoal, isso não é necessário.
+- Os professores que utilizarão o plugin Google Meet™ para Moodle também deverão possuir uma conta na mesma organização. Se você pretende criar as chaves com uma conta pessoal, isso não é necessário.
 
 ### Criar um projeto do Google
 
@@ -13,7 +13,7 @@ Acesse o [Console de API do Google](https://console.developers.google.com/projec
 
 ### Ativar APIs do Google
 
-Para que o plugin Google Meet™ para moodle funcione, você precisa habilitar a API do Google Agenda e a API do Google Drive.
+Para que o plugin Google Meet™ para Moodle funcione, você precisa habilitar a API do Google Agenda e a API do Google Drive.
 
 Para ativar as APIs, faça o seguinte:
 1. [Abra a biblioteca de API](https://console.developers.google.com/apis/library) no console de API do Google. A Biblioteca de APIs lista todas as APIs disponíveis, agrupadas por família de produtos e popularidade.
@@ -43,7 +43,7 @@ Para adquirir o ID do cliente OAuth, faça o seguinte:
 1.  Clique em **Criar credenciais > ID do cliente OAuth**.
 ![createclientid](https://nimbusweb.me/box/attachment/4863109/viqz7ylh47wnnpizvfwe/mI1aue38yTOccgzU/createclientid.png)
 1.  Para criar um ID do cliente OAuth, você precisa primeiro definir o nome do produto na tela de consentimento, clique no botão **Configurar tela de consentimento**.
-1.  Se você estiver criando com uma conta organizacional do Google Workspace, selecione **Interno** na seção User Type. Lembrando que os professores que utilizarão o plugin Google Meet™ para moodle também deverão possuir uma conta na mesma organização.
+1.  Se você estiver criando com uma conta organizacional do Google Workspace, selecione **Interno** na seção User Type. Lembrando que os professores que utilizarão o plugin Google Meet™ para Moodle também deverão possuir uma conta na mesma organização.
     > Se você não tiver uma conta organizacional, precisará selecionar **Externo** e passar pelo processo de verificação do Google. Para saber mais, visite [Unverified Apps](https://support.google.com/cloud/answer/7454865?hl=en&ref_topic=3473162).
 1.  Na etapa 1, **Tela de consentimento OAuth**, insira os dados do seu site Moodle.
 1.  Na etapa 2, **Escopos**, clique no botão **Adicionar ou remover escopos** e adicione os escopos abaixo:
