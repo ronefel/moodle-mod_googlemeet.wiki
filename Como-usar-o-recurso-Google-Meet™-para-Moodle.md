@@ -1,4 +1,4 @@
-O módulo Google Meet™ para Moodle permite ao professor, sem ter que sair do Moodle, criar uma sala do Google Meet e disponibilizar aos alunos as gravações das reuniões salvas no Google Drive.
+O módulo Google Meet™ para Moodle permite ao professor criar uma sala do Google Meet e disponibilizar aos alunos as gravações das reuniões salvas no Google Drive, diretamente do Moodle.
 
 # Configuração
 
@@ -40,7 +40,7 @@ Após autorizar o acesso a sua conta, um evento será criado no seu Calendário 
 
 **Enviar notificação para o estudante:** Se marcada, uma notificação será enviada ao aluno sobre a data de início do evento.
 
-**Minutos antes:** Número de minutos antes do início do evento quando a notificação deve ser enviada.
+**Minutos antes:** Número de minutos antes do início do evento (quando a notificação deve ser enviada).
 
 Clique em Salvar e mostrar.
 
@@ -57,4 +57,4 @@ Após autorizar o acesso a sua conta, a aplicação irá buscar as gravações d
 # Atenção
 Não altere de forma alguma o nome da pasta **Meet Recordings** do seu Google Drive. É nesta pasta onde o Google Meet salva as gravações e é nesta pasta que o módulo Google Meet™ para Moodle busca as gravações.
 
-Se alterar o nome da gravação ou remove-la da pasta **Meet Recordings** esta gravação não será mais sincronizada com o módulo Google Meet™ para Moodle.
+Se o nome da gravação for alterado ou removido da pasta **Meet Recordings**, esta gravação não será mais sincronizada com o módulo Google Meet™ para Moodle.
