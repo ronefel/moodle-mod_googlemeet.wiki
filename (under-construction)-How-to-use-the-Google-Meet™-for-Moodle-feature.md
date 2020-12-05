@@ -46,9 +46,9 @@ Click Save and display.
 
 # Synchronizing recordings with Google Drive
 
-![synchronizewiththedrive](https://nimbusweb.me/box/attachment/4905034/ar6aq39akmrq2dsyvsnv/VTNVVqC9GDucZVqh/sincronizarcomodrive.png)
+![synchronizewiththedrive](https://nimbusweb.me/box/attachment/4950936/5lvwptctutungdy8fc5z/80nkPBVeYJU9xzfX/synchronizewiththedrive.png)
 
-Click the **Sync to Google Drive** button to sign in to the Google service, to authenticate your identity (unless you are already signed in). Then, the service will ask you to authorize the application to access your account, click the **Allow** button. Here is an example of an application authorization request:
+Click the **Sync with Google Drive** button to sign in to the Google service, to authenticate your identity (unless you are already signed in). Then, the service will ask you to authorize the application to access your account, click the **Allow** button. Here is an example of an application authorization request:
 
 ![googledrivepermission](https://nimbusweb.me/box/attachment/4950926/fuat3crgnmpfxya19kv2/Jff8PFFMLnSD1ZNg/googledrivepermission.png)
 
