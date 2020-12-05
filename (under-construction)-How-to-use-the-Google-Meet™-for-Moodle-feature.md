@@ -4,7 +4,7 @@ The Google Meet™ for Moodle module allows the teacher to create a Google Meet 
 
 ### General
 
-![general](https://nimbusweb.me/box/attachment/4905001/kd99fwvnaxc4oyqwuso3/t3L8AF4ID1WfaEB4/geral.png)
+![general](https://nimbusweb.me/box/attachment/4950831/8so36ttz4rflh8g8ii13/BJyb2Yg7I5yYdiKR/general.png)
 
 **Room name:** Enter a name for the meeting room.
 
@@ -14,11 +14,11 @@ The Google Meet™ for Moodle module allows the teacher to create a Google Meet 
 
 ### Recurrence of the event date
 
-![recurrenceoftheeventdate](https://nimbusweb.me/box/attachment/4904934/boozvti3s487f06zy1ym/ikNk7rd8zDnz258Z/recorrenciadadatadoevento.png)
+![recurrenceoftheeventdate](https://nimbusweb.me/box/attachment/4950834/fv9unnklv9fvi5zghec1/aFRBkCYTt8ig21V7/recurrenceoftheeventdate.png)
 
 This function allows you to create multiple recurrences from the date of the event.
 
-**Repeat:** Select the days of the week your class will meet (for example, Monday / Wednesday / Friday).
+**Repeat on:** Select the days of the week your class will meet (for example, Monday / Wednesday / Friday).
 
 **Repeat every:** This allows a frequency setting. If your class will meet every week, select 1; will meet every two weeks, select 2; every 3 weeks, select 3 and so on.
 
@@ -26,23 +26,23 @@ This function allows you to create multiple recurrences from the date of the eve
 
 ### Room URL
 
-![generateurl](https://nimbusweb.me/box/attachment/4904986/32oogwdcdbv5lep7qovx/aiImmwoSpheJQFr4/gerarurl.png)
+![generateurl](https://nimbusweb.me/box/attachment/4950842/eah9hlew6ctbz4nw5lpa/ULCwgfFLbmUmRovd/generateurl.png)
 
-Click the **Generate room URL** button to log into the Google service and authenticate your identity (unless you are already signed in). Then, the service will ask you to authorize the application to access your account, click the **Allow** button. Here is an example of an application authorization request:
+Click the **Generate Room URL** button to log into the Google service and authenticate your identity (unless you are already signed in). Then, the service will ask you to authorize the application to access your account, click the **Allow** button. Here is an example of an application authorization request:
 
-![authorization](https://nimbusweb.me/box/attachment/4904978/mzwi48gfom4nppnxwxul/4DwxwLC4XfW8lwgr/autorizacao.png)
+![authorization](https://nimbusweb.me/box/attachment/4950854/33e08rktbyti1kr9kf0f/VfNuer8dUUTwLyzY/authorization.png)
 
 After authorizing access to your account, an event will be created in your Google Calendar with the information in the fields above and a Google Meet room will be linked to this event.
 
 ### Notification
 
-![notification](https://nimbusweb.me/box/attachment/4904996/086s7dil3nvx52mhlbze/1WiRisQHVoL7NJAR/notificacao.png)
+![notification](https://nimbusweb.me/box/attachment/4950860/63ico190aul5pfnhglkq/fz4oZD79Oza2xzh2/notification.png)
 
 **Send notification to the student:** If checked, a notification will be sent to the student about the start date of the event.
 
 **Minutes before:** Number of minutes before the event starts (when notification must be sent).
 
-Click Save and show.
+Click Save and display.
 
 # Synchronizing recordings with Google Drive
 
@@ -50,7 +50,7 @@ Click Save and show.
 
 Click the **Sync to Google Drive** button to sign in to the Google service, to authenticate your identity (unless you are already signed in). Then, the service will ask you to authorize the application to access your account, click the **Allow** button. Here is an example of an application authorization request:
 
-![googledrivepermission](https://nimbusweb.me/box/attachment/4905053/ov08f4f9chkbzkiac7qx/TYK38bmrChzCww1A/permissaogoogledrive.png)
+![googledrivepermission](https://nimbusweb.me/box/attachment/4950926/fuat3crgnmpfxya19kv2/Jff8PFFMLnSD1ZNg/googledrivepermission.png)
 
 After authorizing access to your account, the application will search for recordings in the **Meet Recordings** folder and set the share link to **Anyone with the link** with read permission.
 
