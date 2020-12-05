@@ -58,6 +58,3 @@ Após autorizar o acesso a sua conta, a aplicação irá buscar as gravações d
 Não altere de forma alguma o nome da pasta **Meet Recordings** do seu Google Drive. É nesta pasta onde o Google Meet salva as gravações e é nesta pasta que o módulo Google Meet™ para Moodle busca as gravações.
 
 Se o nome da gravação for alterado ou removido da pasta **Meet Recordings**, esta gravação não será mais sincronizada com o módulo Google Meet™ para Moodle.
-
-> ©2018 Google LLC All rights reserved.<br/>
-> Google Meet and the Google Meet logo are registered trademarks of Google LLC.
