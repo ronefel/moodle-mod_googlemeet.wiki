@@ -58,6 +58,3 @@ After authorizing access to your account, the application will search for record
 Do not change the name of the **Meet Recordings** folder on your Google Drive in any way. It is in this folder where Google Meet saves recordings and it is in this folder that the Google Meet™ for Moodle module searches for recordings.
 
 If the recording name is changed or removed from the **Meet Recordings** folder, this recording will no longer be synchronized with the Google Meet™ for Moodle module.
-
-> ©2018 Google LLC All rights reserved.<br/>
-> Google Meet and the Google Meet logo are registered trademarks of Google LLC.
