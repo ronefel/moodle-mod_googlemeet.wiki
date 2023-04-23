@@ -48,7 +48,7 @@ Para criar um ID do cliente OAuth, você precisa primeiro definir o nome do prod
 
 Se você estiver criando com uma conta organizacional do Google Workspace, selecione **Interno** na seção User Type. Lembrando que os professores que utilizarão o plugin Google Meet™ para Moodle também deverão possuir uma conta na mesma organização.
 
-    > Se você não tiver uma conta organizacional, precisará selecionar **Externo** e passar pelo processo de verificação do Google. Para saber mais, visite [Unverified Apps](https://support.google.com/cloud/answer/7454865?hl=en&ref_topic=3473162) e [Verify your site ownership](https://support.google.com/webmasters/answer/9008080?visit_id=638178567851573730-2030925702&rd=1).
+> Se você não tiver uma conta organizacional, precisará selecionar **Externo** e passar pelo processo de verificação do Google. Para saber mais, visite [Unverified Apps](https://support.google.com/cloud/answer/7454865?hl=en&ref_topic=3473162) e [Verify your site ownership](https://support.google.com/webmasters/answer/9008080?visit_id=638178567851573730-2030925702&rd=1).
 
 Na etapa 1, **Tela de consentimento OAuth**, insira os dados do seu site Moodle.
 
