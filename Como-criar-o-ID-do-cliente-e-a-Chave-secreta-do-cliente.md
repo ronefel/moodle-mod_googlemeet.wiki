@@ -73,6 +73,16 @@ Clique para adicionar um URI de redirecionamento autorizado. Isso deve ser defin
 
 ![createoauthclientid](https://ronefel.nimbusweb.me/box/attachment/8668637/83ykv56wh10vt3126c7t/GSkVuuiHJA5lpN6H/createoauthclientid.png)
 
-Após salvar as informações nesta página, o Google fornecerá o ID do cliente e o segredo do cliente que você precisa inserir no Moodle.
+Após salvar as informações nesta página, o Google fornecerá o ID do cliente e o Segredo do cliente que você precisa inserir no Moodle.
 
 ![oauthclientcreated](https://ronefel.nimbusweb.me/box/attachment/8668648/we630qdfw6dnyzmoi7ml/TQpfOXWCO4SyJGbg/oauthclientcreated.png)
+
+### Criar o Serviço OAuth do Google
+
+Vá para Administração do site > Server > Serviços OAuth 2 e clique para adicionar um serviço Google.
+
+![oauth2services](https://ronefel.nimbusweb.me/box/attachment/8668743/2evrwx1s1tfetaoauvox/dQB1WV4LV3dWgo2w/oauth2services.png)
+
+Informe o Nome, o ID do cliente, o Segredo do cliente e na opção 'This service will be used' selecione 'Internal services only'. Não altere os outros campos.
+
+![createnewservicegoogle](https://ronefel.nimbusweb.me/box/attachment/8668750/obqhxywdo59ykoo3f9uv/tZa1f0cFohF8f7eN/createnewservicegoogle.png)
