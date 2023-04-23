@@ -1,0 +1,75 @@
+### Requisitos
+
+- Seu site Moodle deve usar HTTPS.
+
+- Você deve usar uma conta organizacional do Google Workspace. É possível usar uma conta pessoal, mas você terá que passar pela verificação do Google antes de usar em produção.
+
+- Os professores que utilizarão o plugin Google Meet™ para Moodle também deverão possuir uma conta na mesma organização. Se você usar uma conta pessoal, isso não é necessário.
+
+### Criar um projeto do Google
+
+Para configurar um cliente OAuth 2 do Google, faça login no [Google Developers Console](https://console.developers.google.com/project) e clique na seta ao lado de "Selecionar um projeto".
+
+![selectaproject](https://ronefel.nimbusweb.me/box/attachment/8668581/pyqeu38fle5wb762xymo/EWMDoZr7kt5EYovI/selectaproject.png)
+
+Clique em 'Criar um novo projeto'
+
+![newproject](https://ronefel.nimbusweb.me/box/attachment/8668585/8coy6q7zeawrtiheo1ip/4Z1VLbv0nYNYeQ7T/newproject.png)
+
+Insira um nome. O nome não é visível para ninguém, então você pode escolher qualquer nome que desejar.
+
+![projectname](https://ronefel.nimbusweb.me/box/attachment/8668587/mww1uumsw1kdckgyktb7/SRb0eYgkWIU7HhqQ/projectname.png)
+
+### Ativar APIs do Google
+
+Para que o plugin Google Meet™ para Moodle funcione, você precisa habilitar a API do Google Agenda e a API do Google Drive.
+
+[Abra a biblioteca de API](https://console.developers.google.com/apis/library) no console de API do Google. A Biblioteca de APIs lista todas as APIs disponíveis, agrupadas por família de produtos e popularidade.
+
+Pesquise por **Google Calendar API** e clique no botão Ativar.
+
+![enablecalendarapi](https://nimbusweb.me/box/attachment/4862998/m3floatnm6dm0d7ckx94/BWqkcGJaRiILrsev/enablecalendarapi.png)
+
+Pesquise por **Google Drive API** e clique no botão Ativar.
+
+![enabledriveapi](https://nimbusweb.me/box/attachment/4863004/fgzh36wg2n0oastq4kal/AzqXiRIXHIIPab9F/enabledriveapi.png)
+
+Se solicitado, aceite os Termos de Serviço da API.
+
+### Obter ID e chave secreta
+
+Para adquirir o ID do cliente e a Chave secreta do cliente, faça o seguinte:
+
+Abra a página de [Credenciais](https://console.developers.google.com/apis/credentials) no console "APIs e serviços".
+Clique em **Criar credenciais > ID do cliente OAuth**.
+
+![createclientid](https://nimbusweb.me/box/attachment/4863109/viqz7ylh47wnnpizvfwe/mI1aue38yTOccgzU/createclientid.png)
+
+Para criar um ID do cliente OAuth, você precisa primeiro definir o nome do produto na tela de consentimento, clique no botão **Configurar tela de consentimento**.
+Se você estiver criando com uma conta organizacional do Google Workspace, selecione **Interno** na seção User Type. Lembrando que os professores que utilizarão o plugin Google Meet™ para Moodle também deverão possuir uma conta na mesma organização.
+
+    > Se você não tiver uma conta organizacional, precisará selecionar **Externo** e passar pelo processo de verificação do Google. Para saber mais, visite [Unverified Apps](https://support.google.com/cloud/answer/7454865?hl=en&ref_topic=3473162) e [Verify your site ownership](https://support.google.com/webmasters/answer/9008080?visit_id=638178567851573730-2030925702&rd=1).
+
+Na etapa 1, **Tela de consentimento OAuth**, insira os dados do seu site Moodle.
+Na etapa 2, **Escopos**, clique no botão **Adicionar ou remover escopos** e adicione os escopos abaixo:
+    * https://www.googleapis.com/auth/calendar.events
+    * https://www.googleapis.com/auth/drive
+
+![addscopes](https://nimbusweb.me/box/attachment/4863249/gs57ei43wa3p09lz4rrm/1vFZWE9rGZbb1rhD/addscopes.png)
+
+Clique no botão **Salvar e continuar**.
+Retorne para [Credenciais](https://console.developers.google.com/apis/credentials) no console "APIs e serviços".
+Clique em **Criar credenciais > ID do cliente OAuth** novamente.
+Em Tipo de aplicativo, selecione **Aplicativo da Web**.
+
+![selectwebapplication](https://nimbusweb.me/box/attachment/4863100/a6hzyv9oel8q7g3baaqo/ErUefqlpGZHHwsZn/selectwebapplication.png)
+
+Insira a URL do seu site Moodle na seção Origens JavaScript autorizadas.
+
+![authorizedorigins](https://nimbusweb.me/box/attachment/4863136/eu6z1ubxdazblv8mqw1m/3S1dCTeKXq9mF29J/authorizedorigins.png)
+
+Após salvar as informações nesta página, o Google fornecerá o ID do cliente e o segredo do cliente que você precisa inserir no Moodle.
+
+![oauthclientcreated](https://ronefel.nimbusweb.me/box/attachment/8668648/we630qdfw6dnyzmoi7ml/TQpfOXWCO4SyJGbg/oauthclientcreated.png)
+
+Retorne para a página [Credenciais](https://console.developers.google.com/apis/credentials) para ver as chaves.
