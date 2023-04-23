@@ -75,3 +75,13 @@ Click to add an authorised redirect URI. This must be set to "your moodle site u
 When you have saved the information on this page, Google will give you the client ID and client secret that you need to enter into Moodle.
 
 ![oauthclientcreated](https://ronefel.nimbusweb.me/box/attachment/8668648/we630qdfw6dnyzmoi7ml/TQpfOXWCO4SyJGbg/oauthclientcreated.png)
+
+### Create Google OAuth service
+
+Go to Site Administration > Server > OAuth 2 Services and click to add a Google service.
+
+![oauth2services](https://ronefel.nimbusweb.me/box/attachment/8668743/2evrwx1s1tfetaoauvox/dQB1WV4LV3dWgo2w/oauth2services.png)
+
+Enter the Name, Client ID, Client secret and in the option 'This service will be used' select 'Only internal services'. Do not change the other fields.
+
+![createnewservicegoogle](https://ronefel.nimbusweb.me/box/attachment/8668750/obqhxywdo59ykoo3f9uv/tZa1f0cFohF8f7eN/createnewservicegoogle.png)
