@@ -50,7 +50,9 @@ Se você estiver criando com uma conta organizacional do Google Workspace, selec
 
 > Se você não tiver uma conta organizacional, precisará selecionar **Externo** e passar pelo processo de verificação do Google. Para saber mais, visite [Unverified Apps](https://support.google.com/cloud/answer/7454865?hl=en&ref_topic=3473162) e [Verify your site ownership](https://support.google.com/webmasters/answer/9008080?visit_id=638178567851573730-2030925702&rd=1).
 
-Na etapa 1, **Tela de consentimento OAuth**, insira os dados do seu site Moodle.
+Na etapa 1, **Tela de consentimento OAuth**, insira os dados do seu site Moodle. É aqui que você fornece as informações públicas que são mostradas aos usuários quando eles são solicitados a autorizar seu aplicativo. Definir um nome de produto é a informação mínima necessária, mas quanto mais informações você fornecer aqui - mais confiança os usuários terão ao conceder essa autorização.
+
+![appinformation](https://ronefel.nimbusweb.me/box/attachment/8668599/u3vo0uv83v6clwol5to5/Dhne4GZQJuftg3ak/appinformation.png)
 
 Na etapa 2, **Escopos**, clique no botão **Adicionar ou remover escopos** e adicione os escopos abaixo:
 * https://www.googleapis.com/auth/calendar.events
@@ -67,7 +69,7 @@ Em Tipo de aplicativo, selecione **Aplicativo da Web**.
 
 ![selectwebapplication](https://nimbusweb.me/box/attachment/4863100/a6hzyv9oel8q7g3baaqo/ErUefqlpGZHHwsZn/selectwebapplication.png)
 
-Clique para adicionar um URI de redirecionamento autorizado. Isso deve ser definido como "url do seu site moodle + /admin/oauth2callback.php". Se o seu site do Moodle está acessível em https://lemon.edu/ então a URL de retorno de chamada deve ser definida como https://lemon.edu/admin/oauth2callback.php.
+Clique para adicionar um URI de redirecionamento autorizado. Isso deve ser definido como "url do seu site moodle + /admin/oauth2callback.php". Se o seu site Moodle está acessível em https://lemon.edu/ então a URL de retorno de chamada deve ser definida como https://lemon.edu/admin/oauth2callback.php.
 
 ![createoauthclientid](https://ronefel.nimbusweb.me/box/attachment/8668637/83ykv56wh10vt3126c7t/GSkVuuiHJA5lpN6H/createoauthclientid.png)
 
